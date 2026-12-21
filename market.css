@@ -861,10 +861,16 @@ a {
   color: #9a4d36;
 }
 .contact-form .button {
-  min-height: 49px;
-  justify-self: start;
-  padding-inline: 22px;
-  font-size: 12px;
+  min-height: 40px;
+  width: 100%;
+  justify-self: stretch;
+  padding-inline: 12px;
+  font-size: 11px;
+}
+.contact-actions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
 }
 
 /* FAQ accordion, including its open/closed indicators. */
@@ -1691,6 +1697,9 @@ dialog::backdrop {
     padding: 18px;
   }
   .contact-form-row {
+    grid-template-columns: 1fr;
+  }
+  .contact-actions {
     grid-template-columns: 1fr;
   }
   .faq-page {
